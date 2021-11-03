@@ -17,4 +17,4 @@ Right click the id_ed25519.pub file and open with Notepad and copy the contents 
 
 `ssh-ed25519 ..... youremail@email.com`
 
-Now follow the instructions at This Link to add that key to your account.
+Now follow the instructions at This [Link](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to add that key to your account.
