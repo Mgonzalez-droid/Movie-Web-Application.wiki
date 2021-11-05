@@ -11,15 +11,15 @@ Oracle instant client is necessary to connect to backend and front end of the we
 
 5. Make a symbolic link inside of the new lib directory as so:
 
-'ln -s ~/instantclient_18_1/libclntsh.dylib ~/lib/'
+`ln -s ~/instantclient_18_1/libclntsh.dylib ~/lib/`
 
 6. Once you complete this create an alias like so:
 
-'export PATH=~/instantclient_18_1:$PATH'
+`export PATH=~/instantclient_18_1:$PATH`
 
 7. Now you can either restart to update the changes to the bashrc file (linux) or just run this command:
 
-'source ~/.bashrc'
+`source ~/.bashrc`
 
 8. You should now be able to connect to the connect to the oracle client.
 
