@@ -1,0 +1,1 @@
+Make sure all changes are merged into develop, once everyone has completed merging their changes we can then merge develop into main.
